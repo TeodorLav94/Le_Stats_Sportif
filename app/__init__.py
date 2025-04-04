@@ -29,7 +29,7 @@ csv_path = "./nutrition_activity_obesity_usa_subset.csv"
 webserver.data_ingestor = DataIngestor(csv_path, logger)
 webserver.data_ingestor.process_csv()
 
-webserver.tasks_runner = ThreadPool()
+webserver.tasks_runner = ThreadPool(webserver.data_ingestor, logger)
 
 webserver.job_counter = 1
 
