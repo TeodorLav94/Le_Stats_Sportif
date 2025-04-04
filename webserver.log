@@ -1,6 +1,50 @@
-2025-04-03 21:38:12,300 - INFO - Initializing data ingestor
-2025-04-03 21:39:01,191 - INFO - Initializing data ingestor
-2025-04-03 22:43:08,404 - INFO - Initializing data ingestor
-2025-04-04 15:27:29,532 - INFO - Initializing data ingestor
-2025-04-04 15:28:34,992 - INFO - Initializing data ingestor
-2025-04-04 15:28:35,107 - INFO - ThreadPool initialized with 2 threads.
+2025-04-04 21:39:33,511 - INFO - Job 330 added to queue.
+2025-04-04 21:39:33,517 - INFO - Processing job 330 with question: Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination)
+2025-04-04 21:39:33,522 - INFO - Job 330 completed.
+2025-04-04 21:39:33,533 - INFO - Job 331 added to queue.
+2025-04-04 21:39:33,533 - INFO - Processing job 331 with question: Percent of adults who report consuming fruit less than one time daily
+2025-04-04 21:39:33,537 - INFO - Job 331 completed.
+2025-04-04 21:39:33,546 - INFO - Job 332 added to queue.
+2025-04-04 21:39:33,547 - INFO - Processing job 332 with question: Percent of adults who engage in muscle-strengthening activities on 2 or more days a week
+2025-04-04 21:39:33,550 - INFO - Job 332 completed.
+2025-04-04 21:39:33,557 - INFO - Job 333 added to queue.
+2025-04-04 21:39:33,557 - INFO - Processing job 333 with question: Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination)
+2025-04-04 21:39:33,562 - INFO - Job 333 completed.
+2025-04-04 21:39:33,569 - INFO - Job 334 added to queue.
+2025-04-04 21:39:33,569 - INFO - Processing job 334 with question: Percent of adults aged 18 years and older who have an overweight classification
+2025-04-04 21:39:33,577 - INFO - Job 334 completed.
+2025-04-04 21:39:33,590 - INFO - Job 335 added to queue.
+2025-04-04 21:39:33,593 - INFO - Processing job 335 with question: Percent of adults who report consuming vegetables less than one time daily
+2025-04-04 21:39:33,598 - INFO - Job 335 completed.
+2025-04-04 21:39:33,610 - INFO - Job 336 added to queue.
+2025-04-04 21:39:33,611 - INFO - Processing job 336 with question: Percent of adults aged 18 years and older who have obesity
+2025-04-04 21:39:33,623 - INFO - Job 336 completed.
+2025-04-04 21:39:33,628 - INFO - Job 337 added to queue.
+2025-04-04 21:39:33,629 - INFO - Processing job 337 with question: Percent of adults who engage in no leisure-time physical activity
+2025-04-04 21:39:33,638 - INFO - Job 337 completed.
+2025-04-04 21:39:33,646 - INFO - Job 338 added to queue.
+2025-04-04 21:39:33,648 - INFO - Processing job 338 with question: Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic physical activity and engage in muscle-strengthening activities on 2 or more days a week
+2025-04-04 21:39:33,651 - INFO - Job 338 completed.
+2025-04-04 21:39:33,658 - INFO - Job 339 added to queue.
+2025-04-04 21:39:33,658 - INFO - Processing job 339 with question: Percent of adults who achieve at least 300 minutes a week of moderate-intensity aerobic physical activity or 150 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination)
+2025-04-04 21:39:33,665 - INFO - Job 339 completed.
+2025-04-04 21:39:33,673 - INFO - Job 340 added to queue.
+2025-04-04 21:39:33,674 - INFO - Processing job 340 with question: Percent of adults who report consuming fruit less than one time daily
+2025-04-04 21:39:33,681 - INFO - Job 340 completed.
+2025-04-04 21:39:33,692 - INFO - Job 341 added to queue.
+2025-04-04 21:39:33,692 - INFO - Processing job 341 with question: Percent of adults who engage in muscle-strengthening activities on 2 or more days a week
+2025-04-04 21:39:33,697 - INFO - Job 341 completed.
+2025-04-04 21:39:33,709 - INFO - Job 342 added to queue.
+2025-04-04 21:39:33,715 - INFO - Processing job 342 with question: Percent of adults who achieve at least 150 minutes a week of moderate-intensity aerobic physical activity or 75 minutes a week of vigorous-intensity aerobic activity (or an equivalent combination)
+2025-04-04 21:39:33,719 - INFO - Job 342 completed.
+2025-04-04 21:39:37,155 - INFO - Initializing data ingestor
+2025-04-04 21:39:37,276 - INFO - ThreadPool initialized with 2 threads.
+2025-04-04 21:39:37,286 - INFO - Job 1 added to queue.
+2025-04-04 21:39:37,286 - INFO - Processing job 1 with question: Percent of adults who have obesity
+2025-04-04 21:39:37,289 - INFO - Shutting down thread pool...
+2025-04-04 21:40:17,214 - INFO - Initializing data ingestor
+2025-04-04 21:40:17,322 - INFO - ThreadPool initialized with 2 threads.
+2025-04-04 21:40:17,332 - INFO - Job 1 added to queue.
+2025-04-04 21:40:17,333 - INFO - Processing job 1 with question: Percent of adults aged 18 years and older who have obesity
+2025-04-04 21:40:17,339 - INFO - Shutting down thread pool...
+2025-04-04 21:40:17,340 - INFO - Job 1 completed.

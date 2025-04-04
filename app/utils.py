@@ -22,3 +22,8 @@ def write_result(job_id, data):
     with open(f"results/{job_id}.json", "w", encoding="utf-8") as fout:
         fout.write(json.dumps(data))
 
+
+def extract_result(job_id):
+    """Reads and returns the result from a JSON file."""
+    with open(f"results/{job_id}.json", "r", encoding="utf-8") as fin:
+        return json.loads(fin.read())
