@@ -1,0 +1,48 @@
+Le Stats Sportif
+
+Le Stats Sportif este o aplicatie web scrisa in Python, folosind framework-ul Flask, care ofera un API pentru analizarea datelor legate de activitatea fizica si obezitate in Statele Unite.
+
+Functionalitati:
+- Rularea cererilor POST catre diferite endpointuri care calculeaza statistici pe baza datelor.
+- Prelucrare asincrona a joburilor folosind un pool de threaduri.
+- Persistenta rezultatelor joburilor in fisiere JSON.
+- Accesarea rezultatelor printr-un endpoint dedicat.
+- Oprirea controlata a thread pool-ului printr-o cerere de shutdown.
+
+Cum functioneaza aplicatia Le Stats Sportif
+Aplicatia este structurata modular si foloseste mai multe componente care lucreaza impreuna pentru a permite procesarea asincrona a cererilor.
+
+1. Pornirea aplicatiei (`app/init.py`)
+- Creeaza un obiect Flask (`webserver`).
+- Configureaza logging-ul pentru a salva evenimente in `webserver.log`.
+- Incarca datele CSV cu ajutorul clasei `DataIngestor`.
+- Porneste un `ThreadPool`, care creeaza si ruleaza un grup de thread-uri (`TaskRunner`) ce proceseaza joburile in fundal.
+
+2. Primirea unei cereri API (`app/routes.py`)
+- Cand serverul primeste o cerere POST (de exemplu `/api/states_mean`), datele din corpul cererii sunt primite in format JSON.
+- In functie de tipul cererii, se seteaza tipul de job (`JobType`) si se inregistreaza jobul in coada folosind `register_job`.
+- Se returneaza clientului un `job_id`, care poate fi folosit ulterior pentru a verifica rezultatul.
+
+3. Procesarea joburilor (`app/task_runner.py`)
+- Fiecare `TaskRunner` este un thread care asteapta in mod continuu in coada de joburi (`tasks_queue`).
+- Cand un job apare, este scos din coada si procesat in functie de tipul de analiza (media globala, top 5, media pe categorii, etc.).
+- Rezultatul este salvat in fisierul `results/<job_id>.json`.
+
+4. Verificarea rezultatului (`GET /api/get_results/<job_id>`)
+- Clientul poate face un request GET pentru a obtine rezultatul unui job.
+- Serverul verifica daca jobul a fost finalizat:
+  - Daca este inca in lucru → status "running".
+  - Daca este terminat → returneaza rezultatul din fisierul JSON.
+
+5. Executie asincrona cu thread pool
+- `ThreadPool` creeaza mai multe threaduri (configurate prin `TP_NUM_OF_THREADS`).
+- Fiecare job este preluat si procesat independent, permitand mai multor cereri sa fie executate simultan, fara a bloca serverul Flask principal.
+
+Testare:
+Testele sunt scrise folosind modulul unittest.
+Comanda in terminal: "python3 -m unittest -v unittests/TestWebserver.py"
+
+Exemplu de request:
+curl -X POST http://127.0.0.1:5000/api/states_mean \
+     -H "Content-Type: application/json" \
+     -d '{"question": "Percent of adults aged 18 years and older who have obesity"}'
